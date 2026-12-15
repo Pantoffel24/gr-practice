@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Computational Physics Practice</title>
+  <meta name="description" content="Python practice problems in numerical methods, orbits, cosmology and Monte Carlo, run in the browser.">
+  <link rel="stylesheet" href="../vendor/katex/katex.min.css">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/comp.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-left">
+      <a class="home-link" href="../index.html">&larr; Home</a>
+      <button id="btn-drawer" class="btn btn-ghost" type="button" aria-expanded="false" aria-controls="drawer">
+        <span aria-hidden="true">&#9776;</span> Problems
+      </button>
+      <h1>Computational Physics</h1>
+    </div>
+    <div class="topbar-right">
+      <span id="progress-summary" class="progress-summary" aria-live="polite"></span>
+      <button id="btn-random" class="btn btn-ghost" type="button">Random</button>
+    </div>
+  </header>
+
+  <div id="scrim" class="scrim" hidden></div>
+
+  <aside id="drawer" class="drawer" hidden aria-label="Problem list">
+    <div class="drawer-head">
+      <h2>Problems</h2>
+      <button id="btn-close-drawer" class="btn btn-ghost" type="button" aria-label="Close problem list">&#10005;</button>
+    </div>
+    <div class="filters">
+      <label>Difficulty
+        <select id="filter-level">
+          <option value="0">All</option>
+          <option value="1">1: Warm-up</option>
+          <option value="2">2: Standard</option>
+          <option value="3">3: Challenging</option>
+        </select>
+      </label>
+      <label>Type
+        <select id="filter-kind">
+          <option value="all">All</option>
+          <option value="guided">Guided (starter code)</option>
+          <option value="open">Open-ended</option>
+        </select>
+      </label>
+      <label class="check"><input type="checkbox" id="filter-hide-done"> Hide completed</label>
+    </div>
+    <nav id="problem-list"></nav>
+    <div class="drawer-foot">
+      <button id="btn-reset" class="link-btn" type="button">Reset my progress</button>
+    </div>
+  </aside>
+
+  <main id="main" class="main" tabindex="-1"></main>
+
+  <footer class="site-foot">
+    <details>
+      <summary>About these problems and how the code runs</summary>
+      <p>
+        The code runs in your browser with Pyodide (Python compiled to WebAssembly), with NumPy and SciPy.
+        The runtime is downloaded from a public CDN the first time you press Run, so that step needs an internet
+        connection and can take a little while. What you type stays in your browser and is never sent anywhere.
+      </p>
+      <p>
+        The problems are original exercises written in plain wording. Each reference solution was run against its checks
+        before being added. The checks test your code against known values or properties, so a pass is good evidence,
+        not a proof of correctness. The supernova data in one problem are synthetic. Please report any error you find.
+      </p>
+    </details>
+    <p class="keys">
+      Keys outside the editor: <kbd>&rarr;</kbd> reveal next, <kbd>&larr;</kbd> hide last, <kbd>J</kbd> / <kbd>K</kbd> next / previous problem,
+      <kbd>P</kbd> problem list. In the editor: <kbd>Ctrl</kbd>+<kbd>Enter</kbd> runs, <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>Enter</kbd> runs the checks,
+      <kbd>Tab</kbd> indents, <kbd>Esc</kbd> leaves the editor.
+    </p>
+  </footer>
+
+  <script src="../vendor/katex/katex.min.js"></script>
+  <script src="../vendor/katex/contrib/auto-render.min.js"></script>
+  <script src="data/harness.js"></script>
+  <script src="data/problems.js"></script>
+  <script src="js/highlight.js"></script>
+  <script src="js/pyrunner.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

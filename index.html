@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Physics Practice</title>
+  <meta name="description" content="Practice problems in general relativity and computational physics.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/landing.css">
+</head>
+<body class="landing">
+  <main class="landing-main">
+    <header class="landing-head">
+      <h1>Physics Practice</h1>
+      <p>Choose a section. In each one you attempt the problem first, then reveal help one step at a time.</p>
+    </header>
+
+    <div class="choices">
+      <a class="choice" href="gr/index.html" id="card-gr">
+        <span class="choice-kicker">Section 1</span>
+        <h2>General Relativity</h2>
+        <p class="choice-desc">
+          Worked problems in introductory GR: geodesics, curvature, gravitational redshift, Schwarzschild orbits
+          and the classic tests. Pen-and-paper style, with maths rendered in the page.
+        </p>
+        <p class="choice-meta" id="meta-gr"></p>
+        <span class="choice-go">Open section &rarr;</span>
+      </a>
+
+      <a class="choice" href="comp/index.html" id="card-comp">
+        <span class="choice-kicker">Section 2</span>
+        <h2>Computational Physics</h2>
+        <p class="choice-desc">
+          Python practice that runs in your browser: numerical methods, orbit and GR numerics, cosmology
+          calculations and Monte Carlo. Edit the code, run automatic checks, and reveal help when stuck.
+        </p>
+        <p class="choice-meta" id="meta-comp"></p>
+        <span class="choice-go">Open section &rarr;</span>
+      </a>
+    </div>
+
+    <p class="landing-note">Your progress is stored in this browser only. Nothing is sent anywhere.</p>
+  </main>
+
+  <script src="gr/data/problems.js"></script>
+  <script src="comp/data/problems.js"></script>
+  <script src="js/landing.js"></script>
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>General Relativity Practice</title>
+  <meta name="description" content="Step-by-step practice problems in introductory general relativity.">
+  <link rel="stylesheet" href="../vendor/katex/katex.min.css">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-left">
+      <a class="home-link" href="../index.html">&larr; Home</a>
+      <button id="btn-drawer" class="btn btn-ghost" type="button" aria-expanded="false" aria-controls="drawer">
+        <span aria-hidden="true">&#9776;</span> Problems
+      </button>
+      <h1>General Relativity</h1>
+    </div>
+    <div class="topbar-right">
+      <span id="progress-summary" class="progress-summary" aria-live="polite"></span>
+      <button id="btn-random" class="btn btn-ghost" type="button">Random</button>
+    </div>
+  </header>
+
+  <div id="scrim" class="scrim" hidden></div>
+
+  <aside id="drawer" class="drawer" hidden aria-label="Problem list">
+    <div class="drawer-head">
+      <h2>Problems</h2>
+      <button id="btn-close-drawer" class="btn btn-ghost" type="button" aria-label="Close problem list">&#10005;</button>
+    </div>
+    <div class="filters">
+      <label>Difficulty
+        <select id="filter-level">
+          <option value="0">All</option>
+          <option value="1">1: Warm-up</option>
+          <option value="2">2: Standard</option>
+          <option value="3">3: Challenging</option>
+        </select>
+      </label>
+      <label class="check"><input type="checkbox" id="filter-hide-done"> Hide completed</label>
+    </div>
+    <nav id="problem-list"></nav>
+    <div class="drawer-foot">
+      <button id="btn-reset" class="link-btn" type="button">Reset my progress</button>
+    </div>
+  </aside>
+
+  <main id="main" class="main" tabindex="-1"></main>
+
+  <footer class="site-foot">
+    <details>
+      <summary>About these problems</summary>
+      <p>
+        Problems are written in original wording on standard introductory GR topics. The reading pointers give chapter
+        numbers in Schutz, <em>A First Course in General Relativity</em> (2nd ed.), and Carroll, <em>Spacetime and Geometry</em>.
+        They point to the topic, not to a specific exercise, and numbering can differ between editions.
+        Numerical results were checked with SymPy and NumPy, but please treat any worked solution with the same scepticism
+        you would bring to a solutions manual, and report any error you find.
+      </p>
+    </details>
+    <p class="keys">
+      Keys: <kbd>&rarr;</kbd> reveal next, <kbd>&larr;</kbd> hide last, <kbd>J</kbd> / <kbd>K</kbd> next / previous problem,
+      <kbd>P</kbd> problem list, <kbd>Esc</kbd> close list.
+    </p>
+  </footer>
+
+  <script src="../vendor/katex/katex.min.js"></script>
+  <script src="../vendor/katex/contrib/auto-render.min.js"></script>
+  <script src="data/problems.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
